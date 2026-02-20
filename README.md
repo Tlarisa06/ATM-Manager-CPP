@@ -1,6 +1,6 @@
 # ATM-Management-System
 
-This C++ project simulates the internal operations of an **ATM (Automated Teller Machine)**, focusing on managing cash reserves and recording detailed transaction histories. The project utilizes custom data structures like linked lists and sets to efficiently organize financial data.
+This C++ project simulates the internal operations of an **ATM**, focusing on managing cash reserves and recording detailed transaction histories. The project utilizes custom data structures like linked lists and sets to efficiently organize financial data.
 
 ---
 
